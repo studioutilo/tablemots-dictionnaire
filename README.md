@@ -2,7 +2,7 @@
 
 Liste de mots français utilisée par l'app TableMots, publiée ici sous sa forme modifiable, comme le demande la licence MPL 2.0.
 
-- `web/mots.txt` : environ 399 000 mots de 2 à 15 lettres, formes fléchies comprises, en majuscules et sans accents.
+- `web/mots.txt` : environ 399 000 mots (de 2 à 15 lettres, sauf quatre plus longs), formes fléchies comprises, en majuscules et sans accents.
 - `web/accents.txt` : l'écriture accentuée de ces mots.
 - `outils/convertir_mots.py` : convertit `mots.txt` en liste lisible, un mot par ligne, et inversement.
 - `outils/preparer_accents.py` : refait `accents.txt` à partir des sources.
