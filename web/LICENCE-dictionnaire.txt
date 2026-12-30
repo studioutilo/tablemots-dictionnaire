@@ -1,0 +1,96 @@
+_______________________________________________________________________________
+
+   DICTIONNAIRES ORTHOGRAPHIQUES FRANÇAIS
+   version 7.5
+
+   Olivier R.
+   https://grammalecte.net/
+
+   Licence :
+     MPL : Mozilla Public License
+     version 2.0  --  http://www.mozilla.org/MPL/2.0/
+
+   Ce dictionnaire ne peut fonctionner qu’avec un logiciel utilisant le
+   correcteur Hunspell : OpenOffice.org 3.2+, Firefox 4+, Thunderbird 5+
+
+   Principaux contributeurs :
+   - Jean-Luc T. ;
+   - Sylvain P. ;
+   - Laurent Dubois ;
+   - Dominique Pellé ;
+   - Pierre Poisson ;
+   - Pierre-Yves ;
+   - Pierre Choffardet ;
+   - Leywen ;
+   - Romain Muller et Serge Bibauw, de l’association RENOUVO, grâce à qui
+     la nouvelle orthographe et ses anciennes variantes ont pu être établies ;
+   - Chantal Contant, pour ses recherches sur la réforme de 1990 ;
+   - Benoît Sagot, qui nous a autorisé à comparer notre lexique avec Lefff,
+     ce qui a mis en évidence des dizaines d’erreurs d’étiquetage grammatical ;
+   - Philipp Burgess, pour la normalisation Unicode avec Hunspell.
+
+   Merci aussi à tous ceux qui ont apporté leur pierre à l’édifice.
+   https://grammalecte.net/members.php?prj=fr
+
+   Pour participer à l’amélioration du dictionnaire, allez sur :
+   https://grammalecte.net/home.php?prj=fr
+
+_______________________________________________________________________________
+
+   À propos des différents dictionnaires français
+_______________________________________________________________________________
+
+   En 1990, le Conseil supérieur à la langue française et l’Académie française
+   ont proposé une réforme de l’orthographe qui concerne plusieurs milliers de
+   mots. L’emploi des nouvelles graphies n’est pas obligatoire. Les anciennes
+   comme les nouvelles sont considérées comme correctes.
+
+   Pour en savoir plus sur la réforme de 1990 :
+   http://www.renouvo.org/regles.php
+   http://www.orthographe-recommandee.info/
+
+   Malgré les rectifications modestes apportées par cette réforme, la nouvelle
+   orthographe suscite beaucoup de polémiques. Afin de satisfaire les exigences
+   de chacun, quatre dictionnaires existent, respectant différemment cette
+   réforme.
+
+    Dictionnaire “Classique”  [recommandé]
+        Ce dictionnaire propose l’orthographe usuelle du français, avec en sus
+        quelques graphies nouvelles rectifiant les incohérences passées.
+
+    Dictionnaire “Réforme 1990”
+        Ce dictionnaire ne connaît que les graphies nouvelles des mots concernés
+        par la réforme de 1990.
+
+    Dictionnaire “Toutes variantes”
+        Ce dictionnaire contient les nouvelles et les anciennes graphies des
+        mots concernés par la réforme de 1990.
+
+_______________________________________________________________________________
+
+   Ajouts à la liste de mots (décembre 2026)
+_______________________________________________________________________________
+
+   La liste mots.txt de cette app part du dictionnaire Grammalecte ci-dessus
+   (formes fléchies, accents retirés). Quelques centaines de formes y ont été
+   ajoutées à la main :
+   - des mots courts relevés pendant les parties (OKA, TOLER, ZEK…) ;
+   - environ 85 mots repérés en comparant la liste au Wiktionnaire
+     (entrées françaises, via le paquet npm @langle/fr, extrait par
+     wiktextract et publié par kaikki.org), puis choisis un par un.
+     Wiktionnaire / Wiktionary : contributeurs listés dans l'historique de
+     chaque page. Licence CC BY-SA 4.0 :
+     https://creativecommons.org/licenses/by-sa/4.0/
+   Les mots de deux lettres suivent la liste officielle ODS 9 (81 mots, dans
+   le code de l'app, engine.js). À part eux, aucune liste de l'ODS n'a servi
+   de source ni de comparaison.
+
+   Le fichier accents.txt donne l'écriture accentuée des mots de mots.txt.
+   Il vient des mêmes sources, sous les mêmes licences ; le script qui le
+   fabrique est outils/preparer_accents.py.
+
+   Les deux fichiers et ce script sont publiés, sous les mêmes licences :
+   https://github.com/studioutilo/tablemots-dictionnaire
+
+   Textes complets des licences, joints à l'app :
+   LICENCE-MPL-2.0.txt et LICENCE-CC-BY-SA-4.0.txt.
