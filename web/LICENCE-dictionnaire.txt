@@ -81,8 +81,8 @@ _______________________________________________________________________________
      Wiktionnaire / Wiktionary : contributeurs listés dans l'historique de
      chaque page. Licence CC BY-SA 4.0 :
      https://creativecommons.org/licenses/by-sa/4.0/
-   Les mots de deux lettres suivent la liste officielle ODS 9 (81 mots, dans
-   le code de l'app, engine.js). À part eux, aucune liste de l'ODS n'a servi
+   Les mots de deux lettres sont les 81 mots admis en compétition (dans
+   le code de l'app, engine.js). À part eux, aucune liste officielle n'a servi
    de source ni de comparaison.
 
    Le fichier accents.txt donne l'écriture accentuée des mots de mots.txt.

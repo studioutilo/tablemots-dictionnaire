@@ -18,4 +18,4 @@ La liste dérive du dictionnaire orthographique [Grammalecte](https://grammalect
 
 Auteurs et détail des modifications : [LICENCE-dictionnaire.txt](web/LICENCE-dictionnaire.txt).
 
-Ce n'est pas l'ODS, le dictionnaire officiel du Scrabble francophone. Ce projet n'est lié ni à Grammalecte ni au Wiktionnaire.
+Ce n'est pas un dictionnaire officiel de compétition. Ce projet est indépendant : il n'est lié ni à Grammalecte, ni au Wiktionnaire, ni à un éditeur de jeux, ni à une fédération.
